@@ -243,6 +243,7 @@ for (const t of tools) server.tool(t.name, t.description, t.inputSchema, t.handl
 | `MEMTRAILS_CACHE` | Where downloads live (default `~/.cache/memtrails`). |
 | `MEMTRAILS_MODEL`, `MEMTRAILS_LLM_API_KEY` or `OPENAI_API_KEY`, `MEMTRAILS_LLM_BASE_URL` | The language model when `llm` is not given. `OPENAI_API_KEY` is sent only to OpenAI's own address. |
 | `MEMTRAILS_EMBED_URL`, `MEMTRAILS_RERANK_URL` (+ `_KEY`, `_MODEL`) | Servers, when not given in options. |
+| `MEMTRAILS_NO_HELLO` | Hides the one-time thank-you printed on a terminal the first time memtrails opens on a machine (never shown in CI, tests or without a terminal). |
 
 ## How it works
 
@@ -287,6 +288,15 @@ independent audit of LoCoMo ([locomo-audit](https://github.com/dial481/locomo-au
 Records stay in `home`. Nothing is sent anywhere unless you configure a language model, an embedding server or a
 rerank server; then what they need is sent to them. Secrets (keys, tokens, credentials in URLs, private keys) are
 scrubbed from what is sent to a language model and from what consolidation keeps.
+
+The first time memtrails opens on a machine, on a terminal, it prints one line of thanks with a link to say hello.
+That is all it does: nothing about you or your data is sent, and `MEMTRAILS_NO_HELLO=1` hides it.
+
+## Using memtrails?
+
+npm counts downloads but never says who uses a package. If memtrails helps you, please say hello in
+[this discussion](https://github.com/cmaftuleac/memtrails/discussions/1): what you use it for, what you feed it, and
+what is missing. A star on the repo tells us too.
 
 ## Licence
 

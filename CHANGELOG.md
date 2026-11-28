@@ -5,6 +5,12 @@ versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.5.5] — 2026-11-28
+
+- The first time memtrails opens on a machine, on a terminal, it prints one line of thanks with a link to say hello
+  ([discussion #1](https://github.com/cmaftuleac/memtrails/discussions/1)). Nothing is sent anywhere; it is never shown
+  in CI, under a test runner or without a terminal, and `MEMTRAILS_NO_HELLO=1` hides it.
+
 ## [0.5.4] — 2026-11-05
 
 - Windows (x64), in all three languages, tested on every change (the tests, and a real memory searched with the real

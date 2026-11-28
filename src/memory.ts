@@ -37,6 +37,7 @@ import { rawKey, stmItem, stmTitle, writeLtm, writeStm } from './core/writer.js'
 import { defaultAsk, openAiAsk, type Ask, type OpenAiAskOptions } from './llm.js';
 import { conversationEntries, entryOf, invalidRecord, recordUid, type Conversation, type MemoryRecord } from './records.js';
 import { buildAgentTools, lastedText, readableDate, searchText, type AgentTool } from './tools/agent-tools.js';
+import { sayHelloOnce } from './hello.js';
 
 export interface MemoryOptions {
   /** Where this memory lives: its logs, its index, its word vectors. */
@@ -221,6 +222,7 @@ export async function openMemory(o: MemoryOptions): Promise<Memory> {
   mkdirSync(dir, { recursive: true, mode: 0o700 });
   try { chmodSync(dir, 0o700); } catch (err) { log(`[memtrails] ${dir} could not be made private: ${(err as Error).message}`); }
   const release = lockHome(dir);
+  sayHelloOnce();
   const started: Started = { proc: null, local: null };
   try {
     return await openIn(dir, o, log, started, release);
