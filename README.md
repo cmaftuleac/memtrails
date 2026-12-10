@@ -2,6 +2,12 @@
 
 **Retrieval and exploration for any text — e-mail, chat, notes, memos, documents, news, commit messages, conversations.**
 
+![A terminal running docs/media/demo.ts: five records added, searchText finding the e-mail about frozen seedlings from the question "why did the young plants die?", consolidate learning from them, and explore walking from the frozen seedlings through breaker B3 to the shed fridge that lost power the same night](docs/media/demo.gif)
+
+<sub>[`docs/media/demo.ts`](docs/media/demo.ts): adding and searching run on your machine alone; `consolidate` asks a language model,
+and `explore` walks what it learned — from the seedlings, through breaker B3, to a fridge the question never mentions.
+The waits are cut.</sub>
+
 [![CI](https://github.com/cmaftuleac/memtrails/actions/workflows/ci.yml/badge.svg)](https://github.com/cmaftuleac/memtrails/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/memtrails.svg)](https://www.npmjs.com/package/memtrails)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

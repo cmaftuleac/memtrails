@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- The repository's social preview, social-preview.png (1280x640): rendered with a headless browser, e.g.
+     chrome --headless --hide-scrollbars --window-size=1280,640 --screenshot=social-preview.png social-preview.html -->
+<html><head><meta charset="utf-8"><style>
+  html, body { margin: 0; width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #1e1e2e; color: #cdd6f4; font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    position: relative; }
+  .glow { position: absolute; inset: 0;
+    background: radial-gradient(900px 520px at 1010px 330px, rgba(137,180,250,0.13), transparent 70%); }
+  .left { position: absolute; left: 88px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; }
+  h1 { margin: 0; font-size: 128px; line-height: 1; font-weight: 800; letter-spacing: -4px; color: #f5f5f7; }
+  h1 span { color: #89b4fa; }
+  .tag { margin-top: 26px; font-size: 40px; line-height: 1.22; font-weight: 500; color: #cdd6f4; }
+  .flow { margin-top: 44px; display: flex; align-items: center; gap: 14px; font-family: "SF Mono", Menlo, monospace; font-size: 28px; }
+  .step { padding: 9px 20px; border-radius: 12px; background: #313244; color: #cdd6f4; }
+  .step.hot { background: #89b4fa; color: #1e1e2e; font-weight: 700; }
+  .arrow { color: #6c7086; }
+  .foot { margin-top: 40px; font-family: "SF Mono", Menlo, monospace; font-size: 22px; color: #7f849c; }
+  svg { position: absolute; right: 60px; top: 70px; }
+</style></head><body>
+<div class="glow"></div>
+<div class="left">
+  <h1>mem<span>trails</span></h1>
+  <div class="tag">Memory an agent can explore,<br>not just query.</div>
+  <div class="flow"><span class="step">search</span><span class="arrow">→</span><span class="step">open</span><span class="arrow">→</span><span class="step hot">explore</span></div>
+  <div class="foot">TypeScript · Python · Rust · local · MIT</div>
+</div>
+<svg width="470" height="500" viewBox="0 0 470 500">
+  <g stroke="#45475a" stroke-width="3" fill="none">
+    <line x1="80" y1="110" x2="210" y2="70"/><line x1="80" y1="110" x2="150" y2="250"/>
+    <line x1="210" y1="70" x2="340" y2="140"/><line x1="150" y1="250" x2="60" y2="370"/>
+    <line x1="340" y1="140" x2="420" y2="60"/><line x1="340" y1="140" x2="410" y2="290"/>
+    <line x1="150" y1="250" x2="300" y2="300"/><line x1="60" y1="370" x2="190" y2="430"/>
+    <line x1="410" y1="290" x2="330" y2="440"/><line x1="190" y1="430" x2="330" y2="440"/>
+  </g>
+  <g stroke="#89b4fa" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="2 14">
+    <path d="M150 250 L300 300 L410 290 L330 440"/>
+  </g>
+  <g fill="#313244" stroke="#585b70" stroke-width="3">
+    <circle cx="80" cy="110" r="16"/><circle cx="210" cy="70" r="13"/><circle cx="340" cy="140" r="17"/>
+    <circle cx="420" cy="60" r="11"/><circle cx="60" cy="370" r="14"/><circle cx="190" cy="430" r="12"/>
+    <circle cx="410" cy="290" r="15"/>
+  </g>
+  <circle cx="150" cy="250" r="24" fill="#f5f5f7" stroke="#89b4fa" stroke-width="5"/>
+  <circle cx="300" cy="300" r="15" fill="#89b4fa"/>
+  <circle cx="330" cy="440" r="24" fill="#a6e3a1" stroke="#1e1e2e" stroke-width="4"/>
+  <g font-family="SF Mono, Menlo, monospace" font-size="20" fill="#a6adc8">
+    <text x="92" y="212">found</text>
+    <text x="268" y="486" fill="#a6e3a1">reached</text>
+  </g>
+</svg>
+</body></html>
